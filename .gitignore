@@ -1,0 +1,20 @@
+# Ignore Python cache and bytecode
+*.pyc
+*/__pycache__
+
+# Ignore database volume (contains local data)
+postgres_data/
+
+# Ignore log files
+*.log
+
+# Ignore local editor or OS files
+.DS_Store
+*~
+
+# Ignore standard Odoo cache/session files often generated locally
+.odooshell
+.odoo_sessions
+
+# Ignore custom addons cache (in case you install external libraries there)
+custom_addons/*.egg-info/
